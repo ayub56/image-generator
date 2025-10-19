@@ -1,0 +1,5 @@
+
+{
+  "name": "VisionCraft AI: Image Generator",
+  "description": "A modern, responsive web application that leverages the Gemini API to generate high-quality images from user-provided text prompts. Users can specify aspect ratios and download their creations."
+}

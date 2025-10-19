@@ -1,0 +1,5 @@
+{
+  "name": "Stellar AI Image Generator",
+  "description": "A modern web application that leverages the Gemini API to generate high-quality images from textual prompts. Users can input descriptions and customize settings to create unique AI-powered visuals.",
+  "requestFramePermissions": []
+}
